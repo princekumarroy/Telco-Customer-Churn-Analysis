@@ -8,7 +8,6 @@ This end-to-end data analytics project investigates customer churn behavior for 
 ---
 
 ## 🖥️ Dashboard Preview
-*(Note: Agar aapne `dashboard_preview.png` naam se screenshot `Telco_Upload` folder mein dala hai, toh woh yahan automatically dikhega. Agar naam alag hai toh neeche file ka exact naam likhein)*
 
 ![Telco Churn Dashboard](Telco_Upload/dashboard_preview.png)
 
